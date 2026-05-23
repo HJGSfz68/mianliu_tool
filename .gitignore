@@ -80,6 +80,7 @@
 **/.gradle/
 local.properties
 *.apk
+!gradle/wrapper/gradle-wrapper.jar
 
 # C/C++/Go/Rust
 *.o
