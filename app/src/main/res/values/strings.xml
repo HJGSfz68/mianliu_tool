@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">免流工具箱</string>
+    <string name="input_hint">请输入链接：</string>
+    <string name="confirm">确认</string>
+    <string name="speed_test">测速</string>
+    <string name="traffic_test">跑流</string>
+    <string name="module_support">模块配套</string>
+    <string name="network_tool_home">免流工具箱</string>
+    <string name="preview_title">流量监控</string>
+    <string name="invalid_url">请输入有效的链接地址</string>
+    <string name="author_name">作者：濑州小法师</string>
+    <string name="author_tagline">爱妖火爱生活。</string>
+    <string name="embedded_page">页面浏览</string>
+    <string name="link_setup">链接设置</string>
+    <string name="home_label">主页</string>
+    <string name="close">关闭</string>
+    <string name="input_notice">该网址保存后不可二次修改，如需更换请卸载后重新安装。</string>
+</resources>

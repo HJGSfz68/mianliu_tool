@@ -78,6 +78,8 @@
 *.war
 *.ear
 **/.gradle/
+local.properties
+*.apk
 
 # C/C++/Go/Rust
 *.o
@@ -148,7 +150,6 @@
 **/android/.gradle/
 **/android/gradlew
 **/android/gradlew.bat
-**/android/local.properties
 **/android/**/GeneratedPluginRegistrant.java
 **/android/**/flutter_*.json
 **/web/.dart_tool/
