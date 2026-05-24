@@ -16,4 +16,21 @@
     <string name="home_label">主页</string>
     <string name="close">关闭</string>
     <string name="input_notice">该网址保存后不可二次修改，如需更换请卸载后重新安装。</string>
+    <string name="widget_desc">Clnc WebUI 快捷开关</string>
+    <string name="widget_start">启动</string>
+    <string name="widget_stop">停止</string>
+    <string name="widget_starting">启动中...</string>
+    <string name="widget_stopping">停止中...</string>
+    <string name="widget_status_working">● 操作中...</string>
+    <string name="widget_status_running">● 运行中</string>
+    <string name="widget_status_stopped">● 已停止</string>
+    <string name="widget_ip_loading">本机 IP: 获取中...</string>
+    <string name="widget_ip_value">本机 IP: %1$s</string>
+    <string name="widget_open_console">打开 Web 控制台</string>
+    <string name="widget_local_console_hint">本地控制台：127.0.0.1:666</string>
+    <string name="widget_no_network">无网络</string>
+    <string name="widget_service_starting">服务启动中...</string>
+    <string name="widget_service_running">WebUI 运行中</string>
+    <string name="widget_service_failed">启动失败</string>
+    <string name="widget_notification_title">CLNC WebUI</string>
 </resources>

@@ -97,5 +97,9 @@ class WebViewActivity : AppCompatActivity() {
                 putExtra(EXTRA_URL, url)
             }
         }
+
+        fun createWidgetConsoleIntent(context: Context): Intent {
+            return createIntent(context, context.getString(R.string.widget_open_console), ClncWidgetProvider.widgetWebUiUrl())
+        }
     }
 }
